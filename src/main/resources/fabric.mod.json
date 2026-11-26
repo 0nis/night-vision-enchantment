@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "nightvisionenchantment",
+  "version": "${version}",
+  "name": "Night Vision Enchantment",
+  "description": "A helmet enchantment that lets you see in the dark. Server-side only.",
+  "authors": [
+    "0nis"
+  ],
+  "contact": {},
+  "license": "GPL-3.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "nl.onis.nightvisionenchantment.NightVisionEnchantmentMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
